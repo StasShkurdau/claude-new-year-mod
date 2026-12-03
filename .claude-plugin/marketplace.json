@@ -1,0 +1,14 @@
+{
+  "name": "claude-new-year-mod",
+  "owner": { "name": "StasShkurdau" },
+  "metadata": {
+    "description": "Новогоднее оформление для терминала Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "new-year",
+      "source": "./",
+      "description": "Новый год в терминале: маскот в колпаке и с бородой Деда Мороза, снег, ёлка, которую наряжает каждый ответ Claude, гирлянда с отсчётом, салют и подарки."
+    }
+  ]
+}
